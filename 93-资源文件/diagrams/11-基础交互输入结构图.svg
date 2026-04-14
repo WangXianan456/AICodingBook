@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">基础交互输入结构图</title>
+  <desc id="desc">展示一份高质量基础输入的四层结构，以及从首轮结果到追问、验证、收束的推进路径。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fffef2"/><stop offset="100%" stop-color="#eff6ff"/></linearGradient>
+    <linearGradient id="stack1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fde68a"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient>
+    <linearGradient id="stack2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bfdbfe"/><stop offset="100%" stop-color="#93c5fd"/></linearGradient>
+    <linearGradient id="stack3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ddd6fe"/><stop offset="100%" stop-color="#c4b5fd"/></linearGradient>
+    <linearGradient id="stack4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bbf7d0"/><stop offset="100%" stop-color="#86efac"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .cardTitle { font: 700 28px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .cardBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .stepTitle { font: 700 24px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .stepBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .note { font: 500 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="110" y="116" class="title">基础交互输入结构图</text>
+  <text x="110" y="156" class="subtitle">高质量基础输入不是一句模糊提问，而是目标、背景、边界、输出要求四层结构的组合</text>
+  <g filter="url(#shadow)">
+    <rect x="110" y="240" width="620" height="126" rx="28" ry="28" fill="url(#stack1)"/>
+    <rect x="140" y="380" width="620" height="126" rx="28" ry="28" fill="url(#stack2)"/>
+    <rect x="170" y="520" width="620" height="126" rx="28" ry="28" fill="url(#stack3)"/>
+    <rect x="200" y="660" width="620" height="126" rx="28" ry="28" fill="url(#stack4)"/>
+    <rect x="980" y="250" width="430" height="120" rx="26" ry="26" fill="#ffffff"/>
+    <rect x="980" y="430" width="430" height="120" rx="26" ry="26" fill="#ffffff"/>
+    <rect x="980" y="610" width="430" height="120" rx="26" ry="26" fill="#ffffff"/>
+  </g>
+  <text x="150" y="292" class="cardTitle">1. 目标</text>
+  <text x="150" y="324" class="cardBody">你要解决什么问题</text>
+  <text x="150" y="352" class="cardBody">不要只说“看看这个”，要说“我要定位什么”</text>
+  <text x="180" y="432" class="cardTitle">2. 背景</text>
+  <text x="180" y="464" class="cardBody">当前项目、模块、日志、目录、已知信息是什么</text>
+  <text x="180" y="492" class="cardBody">信息不一定多，但必须相关</text>
+  <text x="210" y="572" class="cardTitle">3. 边界</text>
+  <text x="210" y="604" class="cardBody">现在是分析、解释、修改，还是只给建议</text>
+  <text x="210" y="632" class="cardBody">边界越清楚，返工越少</text>
+  <text x="240" y="712" class="cardTitle">4. 输出要求</text>
+  <text x="240" y="744" class="cardBody">希望得到列表、步骤、摘要还是代码</text>
+  <text x="240" y="772" class="cardBody">还要说明粒度、格式和优先级</text>
+  <path d="M 760 430 L 960 310" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 790 580 L 960 490" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 820 730 L 960 670" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <text x="1020" y="300" class="stepTitle">首轮结果</text>
+  <text x="1020" y="330" class="stepBody">先拿整体判断，不急着一次做完</text>
+  <text x="1020" y="480" class="stepTitle">继续追问</text>
+  <text x="1020" y="510" class="stepBody">缩小范围、追问关键模块、要求更结构化输出</text>
+  <text x="1020" y="660" class="stepTitle">验证与收束</text>
+  <text x="1020" y="690" class="stepBody">检查文件、入口、日志和结论是否真有依据</text>
+  <rect x="110" y="860" width="1380" height="70" rx="24" ry="24" fill="#ffffff" opacity="0.9" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="144" y="904" class="note">输入质量决定后续整条协作链路的质量。多数时候不是工具不会，而是任务还没有被整理成适合推进的结构。</text>
+</svg>

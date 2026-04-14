@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">团队级能力体系结构图</title>
+  <desc id="desc">展示团队级 AI Coding 能力体系从共识、模板、Skills、案例、风险控制到工作流的渐进结构。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#fdf2f8"/></linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1d4ed8"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient>
+    <linearGradient id="ring1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dbeafe"/><stop offset="100%" stop-color="#bfdbfe"/></linearGradient>
+    <linearGradient id="ring2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dcfce7"/><stop offset="100%" stop-color="#bbf7d0"/></linearGradient>
+    <linearGradient id="ring3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#fde68a"/></linearGradient>
+    <linearGradient id="ring4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ede9fe"/><stop offset="100%" stop-color="#ddd6fe"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .coreTitle { font: 700 34px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #ffffff; }
+      .coreBody { font: 400 20px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: rgba(255,255,255,0.92); }
+      .boxTitle { font: 700 26px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .boxBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .note { font: 500 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="110" y="118" class="title">团队级能力体系结构图</text>
+  <text x="110" y="158" class="subtitle">团队建设不是“大家都在用 AI”这么简单，而是要把个人经验逐步转成可共享、可复用、可维护的组织能力</text>
+
+  <g filter="url(#shadow)">
+    <rect x="620" y="346" width="360" height="190" rx="36" ry="36" fill="url(#core)"/>
+    <rect x="160" y="220" width="270" height="150" rx="28" ry="28" fill="url(#ring1)"/>
+    <rect x="160" y="560" width="270" height="150" rx="28" ry="28" fill="url(#ring2)"/>
+    <rect x="1170" y="220" width="270" height="150" rx="28" ry="28" fill="url(#ring3)"/>
+    <rect x="1170" y="560" width="270" height="150" rx="28" ry="28" fill="url(#ring4)"/>
+  </g>
+
+  <line x1="430" y1="295" x2="620" y2="392" stroke="#64748b" stroke-width="5"/>
+  <line x1="430" y1="635" x2="620" y2="490" stroke="#64748b" stroke-width="5"/>
+  <line x1="1170" y1="295" x2="980" y2="392" stroke="#64748b" stroke-width="5"/>
+  <line x1="1170" y1="635" x2="980" y2="490" stroke="#64748b" stroke-width="5"/>
+
+  <text x="682" y="412" class="coreTitle">团队级能力体系</text>
+  <text x="682" y="456" class="coreBody">共享</text>
+  <text x="748" y="456" class="coreBody">复用</text>
+  <text x="826" y="456" class="coreBody">可维护</text>
+  <text x="682" y="494" class="coreBody">从少量高价值沉淀开始，逐步长成体系</text>
+
+  <text x="192" y="274" class="boxTitle">认知与资料索引</text>
+  <text x="192" y="312" class="boxBody">统一工具定位</text>
+  <text x="192" y="340" class="boxBody">官方资料索引</text>
+
+  <text x="192" y="614" class="boxTitle">模板与 Skills</text>
+  <text x="192" y="652" class="boxBody">高频任务模板</text>
+  <text x="192" y="680" class="boxBody">命令 / Skill / 规则</text>
+
+  <text x="1202" y="274" class="boxTitle">案例与复盘</text>
+  <text x="1202" y="312" class="boxBody">成功案例</text>
+  <text x="1202" y="340" class="boxBody">失败模式沉淀</text>
+
+  <text x="1202" y="614" class="boxTitle">边界与工作流</text>
+  <text x="1202" y="652" class="boxBody">权限与风险控制</text>
+  <text x="1202" y="680" class="boxBody">团队级协作流程</text>
+
+  <rect x="110" y="790" width="1380" height="110" rx="28" ry="28" fill="#ffffff" opacity="0.86" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="144" y="842" class="note">1. 团队建设更稳的顺序通常是：共识与资料索引 -> 模板与 Skills -> 案例与复盘 -> 风险控制与工作流。</text>
+  <text x="144" y="882" class="note">2. 真正难的不是开始使用，而是让新成员也能接入、理解并持续维护这套方法。</text>
+</svg>

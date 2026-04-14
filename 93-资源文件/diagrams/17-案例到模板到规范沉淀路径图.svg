@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">案例到模板到规范沉淀路径图</title>
+  <desc id="desc">展示团队能力建设中，如何把一次次真实案例逐步沉淀为模板、Skill、资料索引、规范与工作流，最终形成可共享的组织能力。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f0fdf4"/><stop offset="100%" stop-color="#eff6ff"/></linearGradient>
+    <linearGradient id="step1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dbeafe"/><stop offset="100%" stop-color="#bfdbfe"/></linearGradient>
+    <linearGradient id="step2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fde68a"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient>
+    <linearGradient id="step3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ddd6fe"/><stop offset="100%" stop-color="#c4b5fd"/></linearGradient>
+    <linearGradient id="step4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bbf7d0"/><stop offset="100%" stop-color="#86efac"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .stepTitle { font: 700 26px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .stepBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .small { font: 700 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #1e293b; }
+      .note { font: 500 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="110" y="116" class="title">案例到模板到规范沉淀路径图</text>
+  <text x="110" y="156" class="subtitle">组织能力不是凭空设计出来的，而是从真实案例中提炼模板、形成 Skill、建立索引与规范，再回流到工作流里</text>
+  <g filter="url(#shadow)">
+    <rect x="110" y="300" width="280" height="360" rx="30" ry="30" fill="url(#step1)"/>
+    <rect x="450" y="300" width="280" height="360" rx="30" ry="30" fill="url(#step2)"/>
+    <rect x="790" y="300" width="280" height="360" rx="30" ry="30" fill="url(#step3)"/>
+    <rect x="1130" y="300" width="360" height="360" rx="30" ry="30" fill="url(#step4)"/>
+  </g>
+  <path d="M 390 480 L 450 480" stroke="#64748b" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 730 480 L 790 480" stroke="#64748b" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 1070 480 L 1130 480" stroke="#64748b" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <text x="145" y="350" class="small">01</text>
+  <text x="145" y="394" class="stepTitle">真实案例</text>
+  <text x="145" y="430" class="stepBody">先记录成功做法</text>
+  <text x="145" y="460" class="stepBody">也记录失败复盘</text>
+  <text x="145" y="510" class="stepBody">价值：</text>
+  <text x="145" y="540" class="stepBody">不再凭印象谈方法</text>
+  <text x="485" y="350" class="small">02</text>
+  <text x="485" y="394" class="stepTitle">模板与 Skill</text>
+  <text x="485" y="430" class="stepBody">提炼高频输入结构</text>
+  <text x="485" y="460" class="stepBody">固化边界、步骤、输出</text>
+  <text x="485" y="510" class="stepBody">价值：</text>
+  <text x="485" y="540" class="stepBody">减少重复组织任务成本</text>
+  <text x="825" y="350" class="small">03</text>
+  <text x="825" y="394" class="stepTitle">资料索引与规范</text>
+  <text x="825" y="430" class="stepBody">统一术语、资料入口、写作口径</text>
+  <text x="825" y="460" class="stepBody">让团队能快速查、快速接入</text>
+  <text x="825" y="510" class="stepBody">价值：</text>
+  <text x="825" y="540" class="stepBody">减少分歧，提升共享效率</text>
+  <text x="1165" y="350" class="small">04</text>
+  <text x="1165" y="394" class="stepTitle">团队工作流与能力体系</text>
+  <text x="1165" y="430" class="stepBody">把模板、Skill、案例、规则</text>
+  <text x="1165" y="460" class="stepBody">接回需求、开发、验证、复盘流程</text>
+  <text x="1165" y="510" class="stepBody">价值：</text>
+  <text x="1165" y="540" class="stepBody">从个人技巧长成组织能力</text>
+  <rect x="110" y="780" width="1380" height="110" rx="28" ry="28" fill="#ffffff" opacity="0.92" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="146" y="832" class="note">团队建设最稳的顺序通常是：先有共享资料和高频模板，再有 Skill 和案例沉淀，最后再扩到更复杂的规则、自动化和团队级工作流。</text>
+  <text x="146" y="868" class="note">不要只积累成功经验，失败复盘往往更能帮助团队识别边界、控制风险、减少重复踩坑。</text>
+</svg>

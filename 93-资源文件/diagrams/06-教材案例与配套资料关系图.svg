@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+  <title id="title">教材案例与配套资料关系图</title>
+  <desc id="desc">展示正文、案例库、模板资源和参考资料之间的联动关系。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#f0fdf4"/></linearGradient>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f766e"/><stop offset="100%" stop-color="#115e59"/></linearGradient>
+    <linearGradient id="box1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dbeafe"/><stop offset="100%" stop-color="#bfdbfe"/></linearGradient>
+    <linearGradient id="box2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ede9fe"/><stop offset="100%" stop-color="#ddd6fe"/></linearGradient>
+    <linearGradient id="box3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dcfce7"/><stop offset="100%" stop-color="#bbf7d0"/></linearGradient>
+    <linearGradient id="box4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#fde68a"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/></marker>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .mainTitle { font: 700 34px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #ffffff; }
+      .mainBody { font: 400 20px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: rgba(255,255,255,0.92); }
+      .boxTitle { font: 700 26px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .boxBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .note { font: 500 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1600" height="960" fill="url(#bg)"/>
+  <text x="110" y="118" class="title">教材案例与配套资料关系图</text>
+  <text x="110" y="158" class="subtitle">教材的可维护性，不只来自正文，而来自“正文 + 案例 + 模板 + 资料”的联动结构</text>
+
+  <g filter="url(#shadow)">
+    <rect x="620" y="180" width="360" height="180" rx="34" ry="34" fill="url(#main)"/>
+    <rect x="170" y="470" width="280" height="170" rx="28" ry="28" fill="url(#box1)"/>
+    <rect x="510" y="470" width="280" height="170" rx="28" ry="28" fill="url(#box2)"/>
+    <rect x="850" y="470" width="280" height="170" rx="28" ry="28" fill="url(#box3)"/>
+    <rect x="1190" y="470" width="280" height="170" rx="28" ry="28" fill="url(#box4)"/>
+  </g>
+
+  <path d="M 700 360 L 310 470" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 770 360 L 650 470" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 830 360 L 990 470" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 900 360 L 1330 470" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 650 640 C 650 742, 1110 720, 1110 640" stroke="#7c3aed" stroke-width="5" stroke-dasharray="10 8" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 310 640 C 310 742, 650 720, 650 640" stroke="#0f766e" stroke-width="5" stroke-dasharray="10 8" fill="none" marker-end="url(#arrow)"/>
+
+  <text x="702" y="246" class="mainTitle">正文章节</text>
+  <text x="702" y="292" class="mainBody">方法、案例、误区与小结</text>
+  <text x="702" y="324" class="mainBody">构成教材的主阅读路径</text>
+
+  <text x="202" y="536" class="boxTitle">案例库</text>
+  <text x="202" y="576" class="boxBody">主案例 / 补充案例</text>
+  <text x="202" y="604" class="boxBody">更完整的场景与过程</text>
+
+  <text x="542" y="536" class="boxTitle">模板资源</text>
+  <text x="542" y="576" class="boxBody">输入清单</text>
+  <text x="542" y="604" class="boxBody">PR / 复盘 / 任务模板</text>
+
+  <text x="882" y="536" class="boxTitle">参考资料</text>
+  <text x="882" y="576" class="boxBody">官方资料分章清单</text>
+  <text x="882" y="604" class="boxBody">引用写法与来源记录</text>
+
+  <text x="1222" y="536" class="boxTitle">后续规范化</text>
+  <text x="1222" y="576" class="boxBody">命令 / Skill</text>
+  <text x="1222" y="604" class="boxBody">团队规则与共享流程</text>
+
+  <rect x="110" y="780" width="1380" height="110" rx="28" ry="28" fill="#ffffff" opacity="0.86" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="144" y="832" class="note">1. 正文中的方法一旦稳定，就应反向沉淀到案例库、模板资源和参考资料目录。</text>
+  <text x="144" y="872" class="note">2. 模板高频使用后，又会继续升级为命令、Skill 或团队级规范，形成持续迭代闭环。</text>
+</svg>

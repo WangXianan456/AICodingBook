@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">工作流设计演进图</title>
+  <desc id="desc">展示 AI Coding 如何从单点使用逐步演进为稳定工作流：单次有效、小闭环、最小工作流、团队级复用。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#eef2ff"/></linearGradient>
+    <linearGradient id="step1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dbeafe"/><stop offset="100%" stop-color="#bfdbfe"/></linearGradient>
+    <linearGradient id="step2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fde68a"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient>
+    <linearGradient id="step3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ddd6fe"/><stop offset="100%" stop-color="#c4b5fd"/></linearGradient>
+    <linearGradient id="step4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bbf7d0"/><stop offset="100%" stop-color="#86efac"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .stepTitle { font: 700 28px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .stepBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .num { font: 700 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #1e293b; }
+      .note { font: 500 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="110" y="116" class="title">工作流设计演进图</text>
+  <text x="110" y="156" class="subtitle">工作流不是一上来就做复杂系统，而是从一次做对，逐步长成可复用、可验证、可共享的稳定路径</text>
+  <g filter="url(#shadow)">
+    <rect x="110" y="280" width="300" height="420" rx="30" ry="30" fill="url(#step1)"/>
+    <rect x="460" y="280" width="300" height="420" rx="30" ry="30" fill="url(#step2)"/>
+    <rect x="810" y="280" width="300" height="420" rx="30" ry="30" fill="url(#step3)"/>
+    <rect x="1160" y="280" width="300" height="420" rx="30" ry="30" fill="url(#step4)"/>
+  </g>
+  <path d="M 410 490 L 460 490" stroke="#64748b" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 760 490 L 810 490" stroke="#64748b" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 1110 490 L 1160 490" stroke="#64748b" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <text x="145" y="330" class="num">01</text>
+  <text x="145" y="374" class="stepTitle">单次有效</text>
+  <text x="145" y="410" class="stepBody">先完成一次有价值使用</text>
+  <text x="145" y="440" class="stepBody">目标清楚、结果可验证</text>
+  <text x="145" y="488" class="stepBody">关键词：</text>
+  <text x="145" y="518" class="stepBody">能用、有效、建立信心</text>
+  <text x="495" y="330" class="num">02</text>
+  <text x="495" y="374" class="stepTitle">小闭环</text>
+  <text x="495" y="410" class="stepBody">形成固定推进节奏</text>
+  <text x="495" y="440" class="stepBody">给任务、补上下文、追问、验证</text>
+  <text x="495" y="488" class="stepBody">关键词：</text>
+  <text x="495" y="518" class="stepBody">可重复、少返工、可收束</text>
+  <text x="845" y="330" class="num">03</text>
+  <text x="845" y="374" class="stepTitle">最小工作流</text>
+  <text x="845" y="410" class="stepBody">把探索、执行、验证串起来</text>
+  <text x="845" y="440" class="stepBody">形成稳定中间产物和交接点</text>
+  <text x="845" y="488" class="stepBody">关键词：</text>
+  <text x="845" y="518" class="stepBody">任务进入、分析、执行、验证、沉淀</text>
+  <text x="1195" y="330" class="num">04</text>
+  <text x="1195" y="374" class="stepTitle">团队级复用</text>
+  <text x="1195" y="410" class="stepBody">把方法沉淀为模板、Skill、规范</text>
+  <text x="1195" y="440" class="stepBody">让经验能共享、能维护、能扩展</text>
+  <text x="1195" y="488" class="stepBody">关键词：</text>
+  <text x="1195" y="518" class="stepBody">共识、复盘、标准化、扩展</text>
+  <rect x="110" y="780" width="1350" height="110" rx="28" ry="28" fill="#ffffff" opacity="0.92" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="146" y="832" class="note">工作流的价值不在复杂，而在每一步都更清楚、更可验证、更容易交给下一步继续推进。</text>
+  <text x="146" y="868" class="note">先做最小闭环，再考虑模板化、Skill 化、自动化，通常比一开始就做重流程更稳。</text>
+</svg>

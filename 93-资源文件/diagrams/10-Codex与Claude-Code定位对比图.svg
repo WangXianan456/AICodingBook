@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">Codex 与 Claude Code 定位对比图</title>
+  <desc id="desc">从产品重心、工作入口、任务风格、扩展重点和适用场景几个维度，对比 Codex 与 Claude Code 的定位差异。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="leftCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="rightCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+    <linearGradient id="centerBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .panelTitle { font: 700 34px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .panelBody { font: 400 20px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+      .tag { font: 700 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #1e293b; }
+      .dim { font: 700 21px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .dimBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .centerTitle { font: 700 24px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #ffffff; }
+      .centerBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: rgba(255,255,255,0.92); }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="110" y="116" class="title">Codex 与 Claude Code 定位对比图</text>
+  <text x="110" y="156" class="subtitle">两者都属于代理化 AI Coding 工具，但产品重心、任务组织方式和扩展侧重点并不完全相同</text>
+  <g filter="url(#shadow)">
+    <rect x="110" y="220" width="520" height="620" rx="30" ry="30" fill="url(#leftCard)"/>
+    <rect x="970" y="220" width="520" height="620" rx="30" ry="30" fill="url(#rightCard)"/>
+    <rect x="660" y="260" width="280" height="540" rx="34" ry="34" fill="url(#centerBar)"/>
+  </g>
+  <text x="150" y="285" class="tag">OpenAI</text>
+  <text x="150" y="330" class="panelTitle">Codex</text>
+  <text x="150" y="368" class="panelBody">更偏任务委托型代理</text>
+  <text x="150" y="404" class="panelBody">强调云端执行、并行推进、代理编排</text>
+  <text x="1010" y="285" class="tag">Anthropic</text>
+  <text x="1010" y="330" class="panelTitle">Claude Code</text>
+  <text x="1010" y="368" class="panelBody">更偏工作流协作型代理</text>
+  <text x="1010" y="404" class="panelBody">强调本地连续协作、IDE/终端嵌入、长期记忆</text>
+  <text x="710" y="328" class="centerTitle">共同底座</text>
+  <text x="695" y="370" class="centerBody">都能读取、编辑、执行代码</text>
+  <text x="697" y="402" class="centerBody">都在向完整开发工作平台演化</text>
+  <text x="690" y="454" class="centerTitle">判断关键</text>
+  <text x="692" y="496" class="centerBody">不要只问谁更强</text>
+  <text x="690" y="528" class="centerBody">而要问谁更适合当前任务</text>
+  <text x="706" y="582" class="centerTitle">匹配原则</text>
+  <text x="690" y="624" class="centerBody">探索协作型任务</text>
+  <text x="692" y="656" class="centerBody">看连续交互与上下文组织</text>
+  <text x="690" y="708" class="centerBody">清晰委托型任务</text>
+  <text x="692" y="740" class="centerBody">看代理推进与执行环境</text>
+  <text x="150" y="480" class="dim">产品重心</text>
+  <text x="150" y="510" class="dimBody">任务委托、后台推进、结果回收</text>
+  <text x="150" y="560" class="dim">典型入口</text>
+  <text x="150" y="590" class="dimBody">App / IDE / CLI / Web / Integrations / Automation</text>
+  <text x="150" y="640" class="dim">任务风格</text>
+  <text x="150" y="670" class="dimBody">边界清晰后交给代理持续推进</text>
+  <text x="150" y="720" class="dim">扩展重点</text>
+  <text x="150" y="750" class="dimBody">Rules / Plugins / Skills / Subagents / Automation</text>
+  <text x="150" y="800" class="dim">适用感受</text>
+  <text x="150" y="830" class="dimBody">更像把任务交给一个可编排的编码代理</text>
+  <text x="1010" y="480" class="dim">产品重心</text>
+  <text x="1010" y="510" class="dimBody">本地协作、连续推进、工作流嵌入</text>
+  <text x="1010" y="560" class="dim">典型入口</text>
+  <text x="1010" y="590" class="dimBody">Terminal / VS Code / JetBrains / Desktop / Browser</text>
+  <text x="1010" y="640" class="dim">任务风格</text>
+  <text x="1010" y="670" class="dimBody">一边探索、一边澄清、一边推进</text>
+  <text x="1010" y="720" class="dim">扩展重点</text>
+  <text x="1010" y="750" class="dimBody">Memory / Commands / Hooks / MCP / Plan Mode / Subagents</text>
+  <text x="1010" y="800" class="dim">适用感受</text>
+  <text x="1010" y="830" class="dimBody">更像嵌在研发现场里的智能协作者</text>
+</svg>

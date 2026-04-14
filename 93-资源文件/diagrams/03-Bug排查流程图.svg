@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Bug 排查流程图</title>
+  <desc id="desc">展示 Bug 排查从现象与日志整理到最小修复和回归验证的稳定分析链。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff7ed"/><stop offset="100%" stop-color="#fff1f2"/></linearGradient>
+    <linearGradient id="warm1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff7ed"/><stop offset="100%" stop-color="#ffedd5"/></linearGradient>
+    <linearGradient id="warm2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#fde68a"/></linearGradient>
+    <linearGradient id="warm3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ede9fe"/><stop offset="100%" stop-color="#ddd6fe"/></linearGradient>
+    <linearGradient id="warm4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dcfce7"/><stop offset="100%" stop-color="#bbf7d0"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#7c2d12" flood-opacity="0.14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9a3412"/></marker>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #431407; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #7c2d12; }
+      .stepNum { font: 700 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #b45309; }
+      .stepTitle { font: 700 28px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #1f2937; }
+      .stepBody { font: 400 19px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .note { font: 500 19px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #374151; }
+    </style>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <circle cx="1030" cy="160" r="120" fill="#fde68a" opacity="0.35"/>
+  <circle cx="190" cy="1420" r="140" fill="#fecdd3" opacity="0.4"/>
+  <text x="110" y="118" class="title">Bug 排查流程图</text>
+  <text x="110" y="158" class="subtitle">正确节奏不是“报错就直接修”，而是先收缩问题空间，再进入最小修复与验证</text>
+  <g filter="url(#shadow)">
+    <rect x="170" y="250" width="860" height="118" rx="28" ry="28" fill="url(#warm1)" stroke="#fdba74" stroke-width="3"/>
+    <rect x="170" y="418" width="860" height="118" rx="28" ry="28" fill="url(#warm1)" stroke="#fb923c" stroke-width="3"/>
+    <rect x="170" y="586" width="860" height="118" rx="28" ry="28" fill="url(#warm2)" stroke="#f59e0b" stroke-width="3"/>
+    <rect x="170" y="754" width="860" height="118" rx="28" ry="28" fill="url(#warm3)" stroke="#a78bfa" stroke-width="3"/>
+    <rect x="170" y="922" width="860" height="118" rx="28" ry="28" fill="url(#warm3)" stroke="#8b5cf6" stroke-width="3"/>
+    <rect x="170" y="1090" width="860" height="118" rx="28" ry="28" fill="url(#warm4)" stroke="#4ade80" stroke-width="3"/>
+    <rect x="170" y="1258" width="860" height="118" rx="28" ry="28" fill="url(#warm4)" stroke="#22c55e" stroke-width="3"/>
+  </g>
+  <path d="M 600 368 L 600 418" stroke="#9a3412" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 600 536 L 600 586" stroke="#9a3412" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 600 704 L 600 754" stroke="#9a3412" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 600 872 L 600 922" stroke="#9a3412" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 600 1040 L 600 1090" stroke="#9a3412" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 600 1208 L 600 1258" stroke="#9a3412" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <text x="218" y="294" class="stepNum">01</text><text x="218" y="328" class="stepTitle">现象与日志整理</text><text x="218" y="354" class="stepBody">先整理现象、复现条件、关键日志和已排除项</text>
+  <text x="218" y="462" class="stepNum">02</text><text x="218" y="496" class="stepTitle">列出候选原因</text><text x="218" y="522" class="stepBody">先让 AI 帮忙建立问题空间，而不是直接生成修复代码</text>
+  <text x="218" y="630" class="stepNum">03</text><text x="218" y="664" class="stepTitle">优先级排序</text><text x="218" y="690" class="stepBody">收缩范围，优先排查最有证据、最可能成立的主假设</text>
+  <text x="218" y="798" class="stepNum">04</text><text x="218" y="832" class="stepTitle">查看关键路径与函数</text><text x="218" y="858" class="stepBody">围绕主假设追代码路径、关键函数和关键状态变化点</text>
+  <text x="218" y="966" class="stepNum">05</text><text x="218" y="1000" class="stepTitle">确认主假设</text><text x="218" y="1026" class="stepBody">只有证据链足够吻合，才值得进入修复建议阶段</text>
+  <text x="218" y="1134" class="stepNum">06</text><text x="218" y="1168" class="stepTitle">给出最小修复</text><text x="218" y="1194" class="stepBody">控制改动范围，优先最小修改，而不是大面积联动重写</text>
+  <text x="218" y="1302" class="stepNum">07</text><text x="218" y="1336" class="stepTitle">验证边界与回归</text><text x="218" y="1362" class="stepBody">修复建议必须和验证建议一起出现，闭环才算成立</text>
+  <rect x="110" y="1442" width="980" height="100" rx="24" ry="24" fill="#ffffff" opacity="0.86"/>
+  <text x="142" y="1498" class="note">每一轮排查都只回答一个更明确的问题。AI 最稳定的作用，是帮助开发者更快收缩问题空间，而不是替代判断。</text>
+</svg>

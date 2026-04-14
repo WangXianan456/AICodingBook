@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">日常工作标准使用节点图</title>
+  <desc id="desc">展示 AI Coding 在日常研发流程中的关键使用节点，从需求进入到复盘沉淀。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#ecfeff"/></linearGradient>
+    <linearGradient id="node1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dbeafe"/><stop offset="100%" stop-color="#bfdbfe"/></linearGradient>
+    <linearGradient id="node2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dcfce7"/><stop offset="100%" stop-color="#bbf7d0"/></linearGradient>
+    <linearGradient id="node3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#fde68a"/></linearGradient>
+    <linearGradient id="node4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fee2e2"/><stop offset="100%" stop-color="#fecaca"/></linearGradient>
+    <linearGradient id="node5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ede9fe"/><stop offset="100%" stop-color="#ddd6fe"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/></marker>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .stepNum { font: 700 20px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #1e3a8a; }
+      .stepTitle { font: 700 28px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .stepBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .small { font: 600 16px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #64748b; }
+      .note { font: 500 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="110" y="118" class="title">日常工作标准使用节点图</text>
+  <text x="110" y="158" class="subtitle">AI 不必贯穿一切细节，但应稳定嵌入几个高价值节点，形成低阻力、高频的工作节奏</text>
+
+  <g filter="url(#shadow)">
+    <rect x="110" y="260" width="248" height="220" rx="28" ry="28" fill="url(#node1)"/>
+    <rect x="408" y="260" width="248" height="220" rx="28" ry="28" fill="url(#node2)"/>
+    <rect x="706" y="260" width="248" height="220" rx="28" ry="28" fill="url(#node3)"/>
+    <rect x="1004" y="260" width="248" height="220" rx="28" ry="28" fill="url(#node4)"/>
+    <rect x="1302" y="260" width="248" height="220" rx="28" ry="28" fill="url(#node5)"/>
+  </g>
+
+  <path d="M 358 370 L 408 370" stroke="#475569" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 656 370 L 706 370" stroke="#475569" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 954 370 L 1004 370" stroke="#475569" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 1252 370 L 1302 370" stroke="#475569" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+
+  <text x="138" y="308" class="stepNum">01</text>
+  <text x="138" y="350" class="stepTitle">需求进入</text>
+  <text x="138" y="392" class="stepBody">先拆任务</text>
+  <text x="138" y="422" class="stepBody">识别影响模块</text>
+  <text x="138" y="452" class="stepBody">收清边界</text>
+
+  <text x="436" y="308" class="stepNum">02</text>
+  <text x="436" y="350" class="stepTitle">模块理解</text>
+  <text x="436" y="392" class="stepBody">先看结构</text>
+  <text x="436" y="422" class="stepBody">抓关键调用链</text>
+  <text x="436" y="452" class="stepBody">缩小关注范围</text>
+
+  <text x="734" y="308" class="stepNum">03</text>
+  <text x="734" y="350" class="stepTitle">局部实现</text>
+  <text x="734" y="392" class="stepBody">只推进局部代码</text>
+  <text x="734" y="422" class="stepBody">补边界条件</text>
+  <text x="734" y="452" class="stepBody">控制改动范围</text>
+
+  <text x="1032" y="308" class="stepNum">04</text>
+  <text x="1032" y="350" class="stepTitle">自测检查</text>
+  <text x="1032" y="392" class="stepBody">整理测试清单</text>
+  <text x="1032" y="422" class="stepBody">列回归点</text>
+  <text x="1032" y="452" class="stepBody">确认验证路径</text>
+
+  <text x="1330" y="308" class="stepNum">05</text>
+  <text x="1330" y="350" class="stepTitle">提交与复盘</text>
+  <text x="1330" y="392" class="stepBody">补说明材料</text>
+  <text x="1330" y="422" class="stepBody">记录经验</text>
+  <text x="1330" y="452" class="stepBody">沉淀模板 / Skill</text>
+
+  <text x="370" y="340" class="small">先拆</text>
+  <text x="668" y="340" class="small">先读</text>
+  <text x="966" y="340" class="small">局部推进</text>
+  <text x="1264" y="340" class="small">留痕沉淀</text>
+
+  <rect x="110" y="600" width="1440" height="210" rx="30" ry="30" fill="#ffffff" opacity="0.84" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="144" y="660" class="note">1. 标准使用方式强调“关键节点介入”，不是让 AI 接管所有细节。</text>
+  <text x="144" y="706" class="note">2. 每个节点最好都留下一个最小结果，例如任务清单、模块摘要、测试检查项、变更说明和复盘备注。</text>
+  <text x="144" y="752" class="note">3. 节点一旦固定下来，个人经验才会慢慢长成稳定习惯，再进一步沉淀成团队共享方法。</text>
+</svg>

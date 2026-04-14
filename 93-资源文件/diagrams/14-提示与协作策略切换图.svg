@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">提示与协作策略切换图</title>
+  <desc id="desc">展示在代码阅读、Bug 排查、功能开发、重构和文档测试等不同研发场景下，应如何切换 AI Coding 的输入与协作策略。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fffef5"/><stop offset="100%" stop-color="#eff6ff"/></linearGradient>
+    <linearGradient id="center" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#2563eb"/></linearGradient>
+    <linearGradient id="nodeA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fde68a"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient>
+    <linearGradient id="nodeB" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bfdbfe"/><stop offset="100%" stop-color="#93c5fd"/></linearGradient>
+    <linearGradient id="nodeC" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fecdd3"/><stop offset="100%" stop-color="#fda4af"/></linearGradient>
+    <linearGradient id="nodeD" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ddd6fe"/><stop offset="100%" stop-color="#c4b5fd"/></linearGradient>
+    <linearGradient id="nodeE" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#bbf7d0"/><stop offset="100%" stop-color="#86efac"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/></filter>
+    <style>
+      .title { font: 700 42px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 22px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .nodeTitle { font: 700 24px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #111827; }
+      .nodeBody { font: 400 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .centerTitle { font: 700 30px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #ffffff; }
+      .centerBody { font: 400 19px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: rgba(255,255,255,0.92); }
+      .note { font: 500 18px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="110" y="116" class="title">提示与协作策略切换图</text>
+  <text x="110" y="156" class="subtitle">同样是 AI Coding，不同任务需要不同协作方式。先分清场景，再切换输入结构和工具角色</text>
+  <g filter="url(#shadow)">
+    <circle cx="800" cy="490" r="150" fill="url(#center)"/>
+    <rect x="140" y="210" width="360" height="120" rx="28" ry="28" fill="url(#nodeA)"/>
+    <rect x="1100" y="210" width="360" height="120" rx="28" ry="28" fill="url(#nodeB)"/>
+    <rect x="140" y="430" width="360" height="120" rx="28" ry="28" fill="url(#nodeC)"/>
+    <rect x="1100" y="430" width="360" height="120" rx="28" ry="28" fill="url(#nodeD)"/>
+    <rect x="620" y="710" width="360" height="120" rx="28" ry="28" fill="url(#nodeE)"/>
+  </g>
+  <line x1="500" y1="270" x2="680" y2="400" stroke="#94a3b8" stroke-width="5"/>
+  <line x1="1100" y1="270" x2="920" y2="400" stroke="#94a3b8" stroke-width="5"/>
+  <line x1="500" y1="490" x2="650" y2="490" stroke="#94a3b8" stroke-width="5"/>
+  <line x1="1100" y1="490" x2="950" y2="490" stroke="#94a3b8" stroke-width="5"/>
+  <line x1="800" y1="640" x2="800" y2="710" stroke="#94a3b8" stroke-width="5"/>
+  <text x="735" y="470" class="centerTitle">先分场景</text>
+  <text x="696" y="505" class="centerBody">再切协作策略</text>
+  <text x="684" y="535" class="centerBody">不要一套输入打天下</text>
+  <text x="170" y="256" class="nodeTitle">代码阅读</text>
+  <text x="170" y="286" class="nodeBody">先结构，后细节</text>
+  <text x="170" y="314" class="nodeBody">先入口、模块、调用链，再解释局部函数</text>
+  <text x="1130" y="256" class="nodeTitle">Bug 排查</text>
+  <text x="1130" y="286" class="nodeBody">现象 -> 假设 -> 排查路径</text>
+  <text x="1130" y="314" class="nodeBody">先分析候选原因，再谈修复</text>
+  <text x="170" y="476" class="nodeTitle">功能开发</text>
+  <text x="170" y="506" class="nodeBody">先拆需求，再进实现</text>
+  <text x="170" y="534" class="nodeBody">减少隐藏假设，分模块推进</text>
+  <text x="1130" y="476" class="nodeTitle">重构任务</text>
+  <text x="1130" y="506" class="nodeBody">先说目标、边界、不变量</text>
+  <text x="1130" y="534" class="nodeBody">高风险时先分析，再最小修改</text>
+  <text x="650" y="756" class="nodeTitle">文档 / 测试 / PR 说明</text>
+  <text x="650" y="786" class="nodeBody">最适合模板化沉淀</text>
+  <text x="650" y="814" class="nodeBody">输入重复、输出固定、团队可共享</text>
+  <rect x="110" y="880" width="1380" height="60" rx="22" ry="22" fill="#ffffff" opacity="0.92" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="144" y="919" class="note">真正有价值的不是“万能提示”，而是场景化协作策略。任务类型一旦切换，输入结构和工具角色也应随之切换。</text>
+</svg>
